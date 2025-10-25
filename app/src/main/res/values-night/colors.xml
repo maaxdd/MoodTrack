@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Night overrides so existing layouts adapt without changes -->
+    <color name="white">#1B232E</color>
+    <color name="dark_blue">#FFFFFFFF</color>
+    <color name="gray">#A0A4AA</color>
+    <color name="light_gray">#2A2F38</color>
+</resources>
